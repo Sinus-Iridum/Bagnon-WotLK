@@ -1,0 +1,12 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/">
+	<Script file="panels\general.lua"/>
+	<Script file="panels\frameOptions.lua"/>
+	<Script file="panels\bagOrder.lua"/>
+	<Script file="panels\inventoryLayout.lua"/>
+	<Script file="panels\displayOptions.lua"/>
+	<Script file="panels\colorOptions.lua"/>
+	<Script file="panels\currency.lua"/>
+	<Script file="panels\forever.lua"/>
+	<Script file="panels\profiles.lua"/>
+	<Script file="panels\about.lua"/>
+</Ui>

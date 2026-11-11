@@ -1,0 +1,6 @@
+Bagnon v1.04.000
+
+- Fixed-height sections so text/buttons shouldn't smash into each other.
+- Reduced to 6 visible rows so the destructive buttons and note have guaranteed space.
+- Removed all math.mod/math.fmod dependency; odd/even rows use normal Lua %, so that
+  deleted-build error cannot recur from this code.

@@ -1,0 +1,5 @@
+Bagnon v1.05.000
+
+- Visual Bag Order → Bag Icon Order.
+- This page now clearly controls only the little bag icons.
+- New Inventory Layout page.

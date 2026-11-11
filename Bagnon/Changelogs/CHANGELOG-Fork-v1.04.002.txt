@@ -1,0 +1,6 @@
+Bagnon v1.04.002
+
+- Fixed properly this time as v1.04.002.
+- Honor Points: uses Interface\TargetingFrame\UI-PVP-Alliance/Horde with Blizzard’s
+  original texture crop.
+- Arena Points: uses Interface\PVPFrame\PVP-ArenaPoints-Icon.

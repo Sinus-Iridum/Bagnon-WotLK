@@ -1,0 +1,20 @@
+## X-GitHub-Repository: https://github.com/Sinus-Iridum/Bagnon-WotLK
+## X-GitHub: https://github.com/Sinus-Iridum
+## X-BagnonBuild: WotLK 3.3.5a v1.06.002
+## Interface: 30300
+## Title: Bagnon Guild Bank
+## Author: Tuller
+## Notes: Single window display for your guild bank
+## Version: 1.0.0
+## RequiredDeps: Bagnon
+## LoadOnDemand: 1
+## DefaultState: enabled
+## X-Fork-Version: 1.06.002
+## X-Fork-Author: Sinus_Iridum
+## X-Maintainer: Sinus_Iridum
+## X-Original-Version: 1.0.0
+## X-Original-Author: Tuller
+## X-Original-Interface: 30300
+## X-Original-DefaultState: disabled
+main.lua
+components.xml

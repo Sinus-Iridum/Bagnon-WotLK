@@ -1,0 +1,3 @@
+Bagnon v1.04.004
+
+- Dropdown bag order visibility fixes.

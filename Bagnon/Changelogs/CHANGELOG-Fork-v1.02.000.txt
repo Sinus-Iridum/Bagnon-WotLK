@@ -1,0 +1,5 @@
+Bagnon v1.02.000
+
+- Added an About page showing original/fork metadata and companion-module status.
+- Added Enable guild bank frame.
+- Added Forever Data integration when Bagnon_Forever is available:.

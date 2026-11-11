@@ -1,0 +1,5 @@
+Bagnon v1.04.006
+
+- Fixed safe width inside the WotLK options viewport.
+- Single column only.
+- No responsive two-column calculations.

@@ -1,0 +1,3 @@
+Bagnon v1.06.000
+
+- Organizer slot locking.

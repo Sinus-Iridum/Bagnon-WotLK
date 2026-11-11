@@ -1,0 +1,91 @@
+Bagnon for WoW 3.3.5a
+Maintainer: Sinus_Iridum
+GitHub profile: https://github.com/Sinus-Iridum
+Project page: https://github.com/Sinus-Iridum/Bagnon-WotLK
+
+v1.06.002
+- Added the full release history and the missing per-version changelogs.
+- Updated the release version and maintainer links.
+
+v1.06.001
+- Fixed the money frame layout and the placement of the slot lock icon.
+
+v1.06.000
+- Organizer slot locking.
+
+v1.05.002
+- Bag frame initialization crash fix.
+
+v1.05.001
+- Old profiles with reverse enabled now migrate to Reverse bag order (legacy).
+- That reproduces the pre-v1.05 visual behavior.
+- New Reverse all visual slots remains available separately.
+
+v1.05.000
+- Visual Bag Order → Bag Icon Order.
+- This page now clearly controls only the little bag icons.
+- New Inventory Layout page.
+
+v1.04.006
+- Fixed safe width inside the WotLK options viewport.
+- Single column only.
+- No responsive two-column calculations.
+
+v1.04.005
+- Currencies brokers layout repair.
+
+v1.04.004
+- Dropdown bag order visibility fixes.
+
+v1.04.003
+- Currency api crash hotfix.
+
+v1.04.002
+- Fixed properly this time as v1.04.002.
+- Honor Points: uses Interface\TargetingFrame\UI-PVP-Alliance/Horde with Blizzard’s
+  original texture crop.
+- Arena Points: uses Interface\PVPFrame\PVP-ArenaPoints-Icon.
+
+v1.04.001
+- Moved dropdowns farther down from section headers.
+- Fixed as v1.04.001.
+- Tab renamed to Currencies & Brokers.
+
+v1.04.000
+- Fixed-height sections so text/buttons shouldn't smash into each other.
+- Reduced to 6 visible rows so the destructive buttons and note have guaranteed space.
+- Removed all math.mod/math.fmod dependency; odd/even rows use normal Lua %, so that
+  deleted-build error cannot recur from this code.
+
+v1.03.002
+- Added a dark/black background behind the character list area.
+- Improved the list presentation so it looks less messy.
+- Profiles tab: visual redesign only, with safer spacing and sectioned layout.
+
+v1.03.000
+- Added a dedicated Brokers tab.
+- Supports up to 20 simultaneous LibDataBroker objects per Bagnon frame.
+- Removed the old < > broker cycler entirely.
+
+v1.02.000
+- Added an About page showing original/fork metadata and companion-module status.
+- Added Enable guild bank frame.
+- Added Forever Data integration when Bagnon_Forever is available:.
+
+v1.01.000
+- Added account-wide BagnonProfiles.
+- Added per-character BagnonCharacterSettings that only stores the selected profile.
+- Added a Profiles page in Bagnon’s options with:.
+
+v1.00.000
+- Fixed the Bagnon-side cause first.
+
+v2.13.3
+- Release details unavailable.
+
+v1.1.2
+- Release details unavailable.
+
+v1.0.0
+- Release details unavailable.
+

@@ -1,0 +1,3 @@
+Bagnon v1.04.003
+
+- Currency api crash hotfix.

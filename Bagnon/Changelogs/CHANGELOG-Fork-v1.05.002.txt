@@ -1,0 +1,3 @@
+Bagnon v1.05.002
+
+- Bag frame initialization crash fix.

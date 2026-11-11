@@ -1,0 +1,5 @@
+Bagnon v1.04.001
+
+- Moved dropdowns farther down from section headers.
+- Fixed as v1.04.001.
+- Tab renamed to Currencies & Brokers.

@@ -1,0 +1,5 @@
+Bagnon v1.01.000
+
+- Added account-wide BagnonProfiles.
+- Added per-character BagnonCharacterSettings that only stores the selected profile.
+- Added a Profiles page in Bagnon’s options with:.

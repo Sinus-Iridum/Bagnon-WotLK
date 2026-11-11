@@ -1,0 +1,5 @@
+Bagnon v1.05.001
+
+- Old profiles with reverse enabled now migrate to Reverse bag order (legacy).
+- That reproduces the pre-v1.05 visual behavior.
+- New Reverse all visual slots remains available separately.

@@ -1,0 +1,5 @@
+Bagnon v1.03.002
+
+- Added a dark/black background behind the character list area.
+- Improved the list presentation so it looks less messy.
+- Profiles tab: visual redesign only, with safer spacing and sectioned layout.
